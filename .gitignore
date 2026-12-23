@@ -1,0 +1,33 @@
+# Raw and processed data. Freddie Mac's terms do not allow sharing loan records,
+# so nothing under data/ is committed except the notes that explain each folder.
+/data/**
+!/data/**/
+!/data/**/README.md
+
+# Backup in case a data file is saved in the wrong folder
+historical_data*
+sample_*.zip
+sample_orig_*
+sample_perf_*
+orig_*.txt
+perf_*.txt
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Web app
+node_modules/
+/web/dist/
+
+# Credentials, editors and operating systems
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
