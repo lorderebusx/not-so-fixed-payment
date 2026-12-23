@@ -1,7 +1,7 @@
 # SQL
 
-DuckDB queries, numbered in the order to run them:
+DuckDB queries. Run one with:
 
 ```
-uv run python analysis/run_sql.py sql/01_first_look.sql
+uv run python analysis/runSql.py sql/firstLook.sql
 ```

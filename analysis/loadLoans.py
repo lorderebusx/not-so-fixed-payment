@@ -1,8 +1,8 @@
 """Load one year of Freddie Mac loans for one state into DuckDB.
 
-Usage:  uv run python analysis/load_loans.py 2022
+Usage:  uv run python analysis/loadLoans.py 2022
 
-Reads the zip files in data/raw/freddie_mac/ without unzipping them by hand, and
+Reads the zip files in data/raw/freddieMac/ without unzipping them by hand, and
 writes two tables to data/processed/mortgage.duckdb:
 
   loans     one row per loan, as it looked when it was made
@@ -22,7 +22,7 @@ from pathlib import Path
 import duckdb
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_DIR = ROOT / "data" / "raw" / "freddie_mac"
+RAW_DIR = ROOT / "data" / "raw" / "freddieMac"
 DB_PATH = ROOT / "data" / "processed" / "mortgage.duckdb"
 
 # Column order from Freddie Mac's user guide, July 2026 layout. The files have no

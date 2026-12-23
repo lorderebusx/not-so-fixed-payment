@@ -26,7 +26,7 @@ Checked on 2026-12-23 against Freddie Mac's [terms](https://capitalmarkets.fredd
 ## Getting the loan files
 
 1. Register on the [dataset page](https://www.freddiemac.com/research/datasets/sf-loanlevel-dataset) and accept the terms. Each user needs their own account.
-2. Save the downloads in `raw/freddie_mac/`.
+2. Save the downloads in `raw/freddieMac/`.
 
 3. For Phase 1, download the 2022 Standard Dataset. Leave the zip as it is, because the loading script reads inside it.
 
