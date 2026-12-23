@@ -4,7 +4,7 @@ A fixed-rate mortgage fixes the loan payment. The full monthly bill also include
 
 **This project asks: do standard mortgage default models underestimate risk in the Texas areas where home insurance costs rose most?**
 
-> **Status: Phase 1 (small database).** The method below is a plan. There are no results yet.
+> **Status: Phase 1 (small database) is done.** The method below is a plan. There are no results yet.
 
 ## Why it matters
 
@@ -46,7 +46,7 @@ No loan data is stored in this repository, because Freddie Mac's terms do not al
 ## Roadmap
 
 - [x] **Phase 0: Setup.** Folders, Python environment, data rules
-- [ ] **Phase 1: Small database.** One year of Texas loans in DuckDB, with basic SQL
+- [x] **Phase 1: Small database.** One year of Texas loans in DuckDB, with basic SQL
 - [ ] **Phase 2: Feasibility check.** All Texas years plus premiums. Are there enough defaults and enough variation?
 - [ ] **Phase 3: Basic model.** Logistic regression trained outside Texas and tested on Texas
 - [ ] **Phase 4: Basic web app.** A risk map, live on GitHub Pages
