@@ -73,18 +73,18 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/), which in
 git clone https://github.com/lorderebusx/not-so-fixed-payment.git
 cd not-so-fixed-payment
 uv sync
-uv run python analysis/check_setup.py
+uv run python analysis/checkSetup.py
 ```
 
 The last command should end with `Setup works.`
 
 ## Build the loan database
 
-Download the 2022 loan files into `data/raw/freddie_mac/` ([instructions](data/README.md#getting-the-loan-files)), then run:
+Download the 2022 loan files into `data/raw/freddieMac/` ([instructions](data/README.md#getting-the-loan-files)), then run:
 
 ```
-uv run python analysis/load_loans.py 2022
-uv run python analysis/run_sql.py sql/01_first_look.sql
+uv run python analysis/loadLoans.py 2022
+uv run python analysis/runSql.py sql/firstLook.sql
 ```
 
 The first command keeps only Texas loans and creates two tables: `loans` (one row per loan) and `payments` (one row per loan per month). The second runs a file of SQL queries and prints the results.

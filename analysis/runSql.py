@@ -1,6 +1,6 @@
 """Run a SQL file against the loan database and print the results.
 
-Usage:  uv run python analysis/run_sql.py sql/01_first_look.sql
+Usage:  uv run python analysis/runSql.py sql/firstLook.sql
 """
 
 import sys
@@ -13,13 +13,15 @@ DB_PATH = Path(__file__).resolve().parent.parent / "data" / "processed" / "mortg
 
 def main() -> None:
     if len(sys.argv) != 2:
-        sys.exit("Usage: uv run python analysis/run_sql.py sql/your_query.sql")
+        sys.exit("Usage: uv run python analysis/runSql.py sql/yourQuery.sql")
     if not DB_PATH.exists():
-        sys.exit("No database yet. Run analysis/load_loans.py first.")
+        sys.exit("No database yet. Run analysis/loadLoans.py first.")
 
     # Lets Windows print the table borders.
     sys.stdout.reconfigure(encoding="utf-8")
     sql = Path(sys.argv[1]).read_text(encoding="utf-8-sig")
+    if not sql.strip():
+        sys.exit(f"{sys.argv[1]} is empty. Was it saved?")
 
     # Read-only, so a query can never change the data by accident.
     with duckdb.connect(str(DB_PATH), read_only=True) as con:
