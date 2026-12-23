@@ -28,4 +28,6 @@ Checked on 2026-12-23 against Freddie Mac's [terms](https://capitalmarkets.fredd
 1. Register on the [dataset page](https://www.freddiemac.com/research/datasets/sf-loanlevel-dataset) and accept the terms. Each user needs their own account.
 2. Save the downloads in `raw/freddie_mac/`.
 
-Phase 1 will list exactly which files to download.
+3. For Phase 1, download the 2022 Standard Dataset. Leave the zip as it is, because the loading script reads inside it.
+
+The script expects the file layout Freddie Mac introduced in July 2026. It stops with a message if a file has a different number of columns.

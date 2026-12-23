@@ -4,7 +4,7 @@ A fixed-rate mortgage fixes the loan payment. The full monthly bill also include
 
 **This project asks: do standard mortgage default models underestimate risk in the Texas areas where home insurance costs rose most?**
 
-> **Status: Phase 0 (setup).** The method below is a plan. There are no results yet.
+> **Status: Phase 1 (small database).** The method below is a plan. There are no results yet.
 
 ## Why it matters
 
@@ -77,6 +77,17 @@ uv run python analysis/check_setup.py
 ```
 
 The last command should end with `Setup works.`
+
+## Build the loan database
+
+Download the 2022 loan files into `data/raw/freddie_mac/` ([instructions](data/README.md#getting-the-loan-files)), then run:
+
+```
+uv run python analysis/load_loans.py 2022
+uv run python analysis/run_sql.py sql/01_first_look.sql
+```
+
+The first command keeps only Texas loans and creates two tables: `loans` (one row per loan) and `payments` (one row per loan per month). The second runs a file of SQL queries and prints the results.
 
 ## License
 
