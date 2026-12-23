@@ -1,0 +1,15 @@
+[project]
+name = "not-so-fixed-payment"
+version = "0.1.0"
+description = "Do standard mortgage default models miss risk where Texas home insurance costs rose most?"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "duckdb>=2.0",
+    "pandas>=3.1",
+]
+
+# This is a set of scripts, so there is no package to build or install.
+[tool.uv]
+package = false
